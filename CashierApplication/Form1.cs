@@ -36,6 +36,24 @@ namespace CashierApplication
             double payment = Convert.ToDouble(txtPayment.Text);
             discountedItem.setPayment(payment);
             lblChangeAmount.Text = discountedItem.getChange().ToString("F2");
+
+
+        }
+        private void logoutToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmLoginAccount loginForm = new frmLoginAccount();
+            loginForm.Show();
+            this.Close();
+        }
+
+        private void exitApplicationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void menuStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
+        {
+
         }
     }
 }
